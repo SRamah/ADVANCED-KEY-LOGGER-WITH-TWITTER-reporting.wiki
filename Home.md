@@ -24,6 +24,9 @@ Master de Recherche « Big Data Analytics & Smart Systems »
 
 
 ### 1. C’est quoi un Key-Logger ?
+<p align="center">
+  <img src="https://raw.githubusercontent.com/SRamah/ADVANCED-KEY-LOGGER-WITH-TWITTER-reporting/master/img/Key-Loggers.png" width="350" title="Key-Logger IRC">
+</p>
 Un Key-Logger (littéralement enregistreur de touches) est un dispositif chargé d'enregistrer les frappes de touches du clavier et de les enregistrer, à l'insu de l'utilisateur. Il s'agit donc d'un dispositif d’espionnage.
 
 Certains Key-Logger sont capables d'enregistrer les URL visitées, les courriers électroniques consultés ou envoyés, les fichiers ouverts, voire de créer une vidéo retraçant toute l'activité de l'ordinateur ! 
@@ -32,7 +35,7 @@ Certains Key-Logger sont capables d'enregistrer les URL visitées, les courriers
 IRC est un protocole de chat simple, efficace et rapide! IRC fonctionne en client-serveur. On appelle réseau IRC, un ensemble de serveur IRC. Sur ce réseau il y a des salons de discussions dans lesquels vous « t’chatter ».
 
 <p align="center">
-  <img src="./img/IRC.png" width="350" title="IRC">
+  <img src="https://raw.githubusercontent.com/SRamah/ADVANCED-KEY-LOGGER-WITH-TWITTER-reporting/master/img/IRC.png" width="350" title="IRC">
 </p>
 
 Le client se connecte sur le réseau, il est dirigé vers un serveur précis. Tous les serveurs du réseau disposent des mêmes salons. Vous discutez donc avec des personnes sur un salon, mais ils ne sont pas tous sur le même serveur que vous. Vous pouvez bien sûr aussi discuter en privé avec une personne précise.
@@ -41,7 +44,7 @@ Ca c’est la partie émergé! Derrière tout ça, il y a un vocabulaire, des co
 
 
 <p align="center">
-  <img src="./img/Key-Logger-IRC.png" width="350" title="Key-Logger IRC">
+  <img src="https://raw.githubusercontent.com/SRamah/ADVANCED-KEY-LOGGER-WITH-TWITTER-reporting/master/img/Key-Logger-IRC.png" width="350" title="Key-Logger IRC">
 </p>
 
 Donc un **Key-Logger IRC** utilise un canal de discussion pour envoyer les données collectées chez le client vers le master.
@@ -52,7 +55,7 @@ Pour nous Twitter représente la canal de communication, et pour garder le flux 
 
 ### 3. Architecture Client/Master
 <p align="center">
-  <img src="./img/Architecture.png" width="350" title="Key-Logger IRC">
+  <img src="https://raw.githubusercontent.com/SRamah/ADVANCED-KEY-LOGGER-WITH-TWITTER-reporting/master/img/Architecture.png" width="350" title="Key-Logger IRC">
 </p>
 
 ### 4. Fonctionnement général
@@ -98,14 +101,14 @@ Pour nous Twitter représente la canal de communication, et pour garder le flux 
 
 #### Binding
 <p align="center">
-  <img src="./img/binding.png" width="350" title="Key-Logger IRC">
+  <img src="https://raw.githubusercontent.com/SRamah/ADVANCED-KEY-LOGGER-WITH-TWITTER-reporting/master/img/binding.png" width="350" title="Key-Logger IRC">
 </p>
 
 ### 6. Demonstration
-!video[ Demo ]( "./demo/Key-Logger-IRC.mp4" ){ size=10 }
+![Video](https://raw.githubusercontent.com/SRamah/ADVANCED-KEY-LOGGER-WITH-TWITTER-reporting/master/demo/Key-Logger-IRC.mov)
 
 <video controls="controls">
-  <source type="video/mp4" src="./demo/Key-Logger-IRC.mp4"></source>
+  <source type="video/mp4" src="https://github.com/SRamah/ADVANCED-KEY-LOGGER-WITH-TWITTER-reporting/blob/master/demo/Key-Logger-IRC.mov"></source>
   <p>Your browser does not support the video element.</p>
 </video>
 
